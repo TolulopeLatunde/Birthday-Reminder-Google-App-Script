@@ -1,3 +1,3 @@
-# Birthday-Reminder-Google-App-Script
+# Birthday reminders from Google Sheets
 
-This repository contains a Google Apps Script project designed to automatically send staff birthday reminders via email. The script fetches birthday data from a Google Sheets document and sends personalized email notifications to team members or HR on the specified date.
+I wrote this Google Apps Script to send staff birthday reminders from a Google Sheet. It reads the dates in the sheet and emails the corresponding reminders to team members or HR.
